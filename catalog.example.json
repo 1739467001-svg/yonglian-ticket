@@ -1,0 +1,243 @@
+{
+  "ticketTypes": [
+    "优待票",
+    "成人票",
+    "游乐场单人票",
+    "游乐场亲子票",
+    "单人年卡"
+  ],
+  "ticketRules": [
+    {
+      "type": "游乐场亲子票",
+      "pattern": "亲子"
+    },
+    {
+      "type": "单人年卡",
+      "pattern": "年卡"
+    },
+    {
+      "type": "优待票",
+      "pattern": "优待|优惠票|儿童|学生|老人|退役军人"
+    },
+    {
+      "type": "成人票",
+      "pattern": "成人|单人大门票|大门票"
+    },
+    {
+      "type": "游乐场单人票",
+      "pattern": "游乐场"
+    }
+  ],
+  "ticketAlias": {},
+  "priceTable": {},
+  "settlePrice": {},
+  "personFactor": {
+    "优待票": 1,
+    "成人票": 1,
+    "游乐场单人票": 1,
+    "游乐场亲子票": 2,
+    "单人年卡": 1
+  },
+  "templates": [
+    {
+      "platform": "meituan",
+      "platformName": "美团",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "美团订单号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "应付金额"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "douyin",
+      "platformName": "抖音",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "核销ID"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "核销时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "商家应得"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "douyin",
+      "platformName": "抖音",
+      "direction": -1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "核销ID"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "核销时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "商家应得"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "ctrip",
+      "platformName": "携程",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "订单号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "使用日期",
+            "核销时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "总底价"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "tongcheng",
+      "platformName": "同程",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "第三方流水号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "消费开始日期",
+            "取票时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "结算金额"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "iyonglian",
+      "platformName": "i永联",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "订单号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "核销日期",
+            "使用日期"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "预计到账"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "ttx",
+      "platformName": "天天鲜",
+      "direction": 1,
+      "defaultTicketType": "成人票",
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "单据编号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "核销/送达时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "实际金额"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "zjgwsly",
+      "platformName": "张家港文商旅",
+      "direction": 1,
+      "defaultTicketType": "成人票",
+      "fields": {
+        "row_key": {
+          "aliases": [
+            "订单号"
+          ]
+        },
+        "visit_time": {
+          "aliases": [
+            "扫码时间"
+          ]
+        },
+        "net_amount": {
+          "aliases": [
+            "金额"
+          ]
+        }
+      }
+    },
+    {
+      "platform": "offline",
+      "platformName": "线下散客",
+      "direction": 1,
+      "defaultTicketType": null,
+      "fields": {
+        "net_amount": {
+          "aliases": [
+            "金额"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+*
+!app.py
+!reports.py
+!imports.py
+!requirements.txt
+!web/
+!web/**
+!wheels/
+!wheels/**
+**/.DS_Store
+!workflow.py
+!catalog.example.json
+web/core/
